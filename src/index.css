@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #060607;
+    color: #f4f4f5;
+    font-family: var(--font-display);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #060607;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #27272a;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #71717a;
+  }
+}
+
+.studio-spotlight {
+  background: radial-gradient(
+    ellipse 55% 50% at 50% 48%,
+    rgba(255, 255, 255, 0.06) 0%,
+    rgba(161, 161, 170, 0.025) 45%,
+    rgba(6, 6, 7, 0) 78%
+  );
+}
+
+.architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.prismatic-visor-ring {
+  background: conic-gradient(
+    from 140deg,
+    #f97316,
+    #eab308,
+    #22c55e,
+    #06b6d4,
+    #6366f1,
+    #ec4899,
+    #f97316
+  );
+}
+
+.prismatic-hairline {
+  background: linear-gradient(
+    90deg,
+    #f97316 0%,
+    #eab308 25%,
+    #22c55e 50%,
+    #06b6d4 75%,
+    #6366f1 100%
+  );
+}
+
+@keyframes botArmIdleLeft {
+  0%, 100% {
+    transform: rotate(6deg);
+  }
+  50% {
+    transform: rotate(15deg);
+  }
+}
+
+@keyframes botArmIdleRight {
+  0%, 100% {
+    transform: rotate(-6deg);
+  }
+  50% {
+    transform: rotate(-16deg);
+  }
+}
+
+@keyframes botHandWave {
+  0% {
+    transform: rotate(-125deg) translateY(-4px);
+  }
+  25% {
+    transform: rotate(-150deg) translateY(-6px);
+  }
+  50% {
+    transform: rotate(-118deg) translateY(-4px);
+  }
+  75% {
+    transform: rotate(-148deg) translateY(-6px);
+  }
+  100% {
+    transform: rotate(-125deg) translateY(-4px);
+  }
+}
+
+.bot-arm-idle-left {
+  animation: botArmIdleLeft 3.4s ease-in-out infinite;
+}
+
+.bot-arm-idle-right {
+  animation: botArmIdleRight 3.4s ease-in-out infinite;
+}
+
+.bot-arm-wave {
+  animation: botHandWave 0.85s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

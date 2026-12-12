@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" width="100%" fill="none">
+  <defs>
+    <radialGradient id="spot" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="55%" stop-color="#a1a1aa" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#060607" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="visorRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="22%" stop-color="#eab308"/>
+      <stop offset="45%" stop-color="#22c55e"/>
+      <stop offset="68%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="ceramic" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4d4d8"/>
+      <stop offset="50%" stop-color="#71717a"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+    <linearGradient id="prismaticLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="30%" stop-color="#eab308"/>
+      <stop offset="65%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+      @keyframes floatBot {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+      @keyframes armLeft {
+        0%, 100% { transform: rotate(8deg); }
+        50% { transform: rotate(18deg); }
+      }
+      @keyframes armWave {
+        0%, 100% { transform: rotate(-18deg); }
+        25% { transform: rotate(-135deg); }
+        45% { transform: rotate(-155deg); }
+        65% { transform: rotate(-125deg); }
+        85% { transform: rotate(-145deg); }
+      }
+      @keyframes blink {
+        0%, 44%, 48%, 100% { transform: scaleY(1); }
+        46% { transform: scaleY(0.12); }
+      }
+      .bot-body { animation: floatBot 4s ease-in-out infinite; }
+      .arm-l { transform-origin: 512px 232px; animation: armLeft 3.4s ease-in-out infinite; }
+      .arm-r { transform-origin: 608px 232px; animation: armWave 5.2s ease-in-out infinite; }
+      .eyes { transform-origin: 560px 168px; animation: blink 4.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1120" height="460" fill="#060607"/>
+  <rect width="1120" height="460" fill="url(#spot)"/>
+
+  <!-- Outer Architectural Frame -->
+  <rect x="24" y="20" width="1072" height="420" fill="#08080a" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.12"/>
+  <line x1="430" y1="20" x2="430" y2="440" stroke="#ffffff" stroke-opacity="0.1"/>
+  <line x1="710" y1="20" x2="710" y2="440" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <!-- Corner + ticks -->
+  <text x="19" y="25" fill="#71717a" font-size="13" class="mono">+</text>
+  <text x="1091" y="25" fill="#71717a" font-size="13" class="mono">+</text>
+  <text x="19" y="445" fill="#71717a" font-size="13" class="mono">+</text>
+  <text x="1091" y="445" fill="#71717a" font-size="13" class="mono">+</text>
+
+  <!-- Left Column: Bio & Name Lockup -->
+  <text x="54" y="64" fill="#71717a" font-size="11" letter-spacing="1.5" class="mono">@rohitkashyap7398</text>
+  <text x="54" y="96" fill="#d4d4d8" font-size="12" class="mono">B.TECH CSE GRADUATE BUILDING SCALABLE,</text>
+  <text x="54" y="116" fill="#d4d4d8" font-size="12" class="mono">PRODUCTION-READY MERN APPS WITH POLISHED UX.</text>
+  <text x="54" y="146" fill="#71717a" font-size="11" class="mono">Lucknow, IN · Sheryians Pvt. Ltd. (Remote)</text>
+
+  <text x="54" y="236" fill="#a1a1aa" font-size="11" letter-spacing="2.4" class="mono">HELLO, WORLD. I AM</text>
+  <text x="54" y="290" fill="#ffffff" font-size="44" font-weight="800" letter-spacing="-1" class="sans">Rohit Kashyap</text>
+
+  <rect x="54" y="314" width="234" height="32" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.25"/>
+  <text x="68" y="334" fill="#ffffff" font-size="11" font-weight="600" letter-spacing="1.2" class="mono">FULL STACK · UI/UX · GEN AI</text>
+  <text x="302" y="334" fill="#a1a1aa" font-size="11" class="mono">Available</text>
+
+  <rect x="54" y="372" width="174" height="36" rx="4" fill="#ffffff"/>
+  <text x="141" y="394" text-anchor="middle" fill="#060607" font-size="11" font-weight="700" class="mono">56 REPOS · 43 TOOLS</text>
+
+  <rect x="240" y="372" width="152" height="36" rx="4" fill="none" stroke="#ffffff" stroke-opacity="0.22"/>
+  <text x="316" y="394" text-anchor="middle" fill="#e4e4e7" font-size="11" class="mono">SINCE JAN 2024</text>
+
+  <!-- Center Column: Animated 3D-Style Prismatic Bot -->
+  <text x="454" y="54" fill="#71717a" font-size="10" letter-spacing="2" class="mono">STUDIO VIEWPORT</text>
+  <text x="686" y="54" text-anchor="end" fill="#a1a1aa" font-size="10" class="mono">NODE 01</text>
+
+  <ellipse cx="560" cy="378" rx="76" ry="12" fill="#000000" fill-opacity="0.75"/>
+
+  <g class="bot-body">
+    <!-- Left Arm -->
+    <g class="arm-l">
+      <circle cx="512" cy="232" r="6" fill="#52525b" stroke="#ffffff" stroke-opacity="0.25"/>
+      <rect x="504" y="236" width="15" height="34" rx="7.5" fill="url(#ceramic)" stroke="#ffffff" stroke-opacity="0.18"/>
+      <rect x="505" y="271" width="13" height="22" rx="6" fill="#52525b" stroke="#ffffff" stroke-opacity="0.18"/>
+      <rect x="506" y="292" width="4" height="10" rx="2" fill="#d4d4d8"/>
+      <rect x="513" y="292" width="4" height="10" rx="2" fill="#d4d4d8"/>
+    </g>
+
+    <!-- Right Waving Arm -->
+    <g class="arm-r">
+      <circle cx="608" cy="232" r="6" fill="#52525b" stroke="#ffffff" stroke-opacity="0.25"/>
+      <rect x="601" y="236" width="15" height="34" rx="7.5" fill="url(#ceramic)" stroke="#ffffff" stroke-opacity="0.18"/>
+      <rect x="602" y="271" width="13" height="22" rx="6" fill="#52525b" stroke="#ffffff" stroke-opacity="0.18"/>
+      <rect x="603" y="292" width="4" height="10" rx="2" fill="#d4d4d8"/>
+      <rect x="610" y="292" width="4" height="10" rx="2" fill="#d4d4d8"/>
+    </g>
+
+    <!-- Legs -->
+    <rect x="536" y="302" width="18" height="24" rx="4" fill="#3f3f46" stroke="#ffffff" stroke-opacity="0.16"/>
+    <rect x="531" y="324" width="28" height="10" rx="3" fill="#27272a" stroke="#ffffff" stroke-opacity="0.2"/>
+    <rect x="566" y="302" width="18" height="24" rx="4" fill="#3f3f46" stroke="#ffffff" stroke-opacity="0.16"/>
+    <rect x="561" y="324" width="28" height="10" rx="3" fill="#27272a" stroke="#ffffff" stroke-opacity="0.2"/>
+
+    <!-- Neck & Torso -->
+    <rect x="546" y="218" width="28" height="10" fill="#18181b"/>
+    <rect x="522" y="226" width="76" height="78" rx="14" fill="url(#ceramic)" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="534" y="244" fill="#18181b" font-size="9" font-weight="800" class="mono">RK·AI</text>
+    <rect x="572" y="238" width="14" height="5" rx="2.5" fill="#18181b" fill-opacity="0.7"/>
+    <rect x="534" y="258" width="52" height="4" rx="2" fill="url(#prismaticLine)"/>
+    <rect x="532" y="274" width="56" height="20" rx="5" fill="#18181b"/>
+    <text x="560" y="287" text-anchor="middle" fill="#e4e4e7" font-size="8.5" class="mono">GITHUB</text>
+
+    <!-- Ear Cups & Antenna -->
+    <rect x="542" y="108" width="36" height="8" rx="3" fill="#52525b" stroke="#ffffff" stroke-opacity="0.2"/>
+    <rect x="492" y="140" width="12" height="54" rx="5" fill="#3f3f46" stroke="#ffffff" stroke-opacity="0.2"/>
+    <rect x="616" y="140" width="12" height="54" rx="5" fill="#3f3f46" stroke="#ffffff" stroke-opacity="0.2"/>
+
+    <!-- Head Outer Ceramic + Prismatic Visor -->
+    <rect x="500" y="116" width="120" height="104" rx="24" fill="url(#ceramic)" stroke="#ffffff" stroke-opacity="0.25"/>
+    <rect x="510" y="126" width="100" height="84" rx="18" fill="url(#visorRing)"/>
+    <rect x="514" y="130" width="92" height="76" rx="14" fill="#070709"/>
+
+    <!-- Blinking Eyes -->
+    <g class="eyes">
+      <rect x="536" y="158" width="14" height="20" rx="4" fill="#ffffff"/>
+      <rect x="570" y="158" width="14" height="20" rx="4" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <text x="454" y="418" fill="#71717a" font-size="10" class="mono">MERN · GEN AI · 3D WEB</text>
+  <text x="686" y="418" text-anchor="end" fill="#71717a" font-size="10" class="mono">PORTFOLIO 2026</text>
+
+  <!-- Right Column: Disciplines -->
+  <text x="740" y="64" fill="#71717a" font-size="10" letter-spacing="2" class="mono">CORE DISCIPLINES</text>
+  <line x1="740" y1="80" x2="1066" y2="80" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <text x="740" y="112" fill="#e4e4e7" font-size="12" class="mono">Full Stack (MERN)</text>
+  <text x="1066" y="112" text-anchor="end" fill="#71717a" font-size="12" class="mono">01</text>
+
+  <text x="740" y="146" fill="#e4e4e7" font-size="12" class="mono">UI/UX &amp; Prototyping</text>
+  <text x="1066" y="146" text-anchor="end" fill="#71717a" font-size="12" class="mono">02</text>
+
+  <text x="740" y="180" fill="#e4e4e7" font-size="12" class="mono">Generative AI</text>
+  <text x="1066" y="180" text-anchor="end" fill="#71717a" font-size="12" class="mono">03</text>
+
+  <text x="740" y="214" fill="#e4e4e7" font-size="12" class="mono">Real-Time &amp; Payments</text>
+  <text x="1066" y="214" text-anchor="end" fill="#71717a" font-size="12" class="mono">04</text>
+
+  <text x="740" y="248" fill="#e4e4e7" font-size="12" class="mono">Creative 3D Web</text>
+  <text x="1066" y="248" text-anchor="end" fill="#71717a" font-size="12" class="mono">05</text>
+
+  <line x1="740" y1="306" x2="1066" y2="306" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="740" y="340" fill="#a1a1aa" font-size="12" class="sans">Engineering partner for scalable web</text>
+  <text x="740" y="358" fill="#a1a1aa" font-size="12" class="sans">apps, UI systems, and applied AI.</text>
+  <text x="740" y="400" fill="#ffffff" font-size="12" class="mono">github.com/rohitkashyap7398 ↗</text>
+</svg>
